@@ -2,7 +2,7 @@
  * @name DontMaskPastedURLs
  * @author PurelyAndy
  * @description Makes it so that when you paste a link with some text selected, it just replaces the text rather than creating a [masked link](https://example.com)
- * @version 1.1.1
+ * @version 1.1.2
  * @authorId 702958966308601957
  * @authorLink https://github.com/PurelyAndy
  * @source https://github.com/PurelyAndy/bdplugins/tree/main/DontMaskPastedURLs
@@ -85,7 +85,7 @@ module.exports = class DontMaskPastedURLs {
                             type: "set_selection",
                             newProperties: originalSelection
                         })
-                        return originalInsertText.call(editor, text.slice(2, text.length - 2));
+                        return originalInsertText.call(editor, text.slice(2, text.length - 1));
                     }
 
                     return originalInsertText.call(editor, text);
